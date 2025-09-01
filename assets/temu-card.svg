@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+    <linearGradient id="gg" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff7a18"/><stop offset="1" stop-color="#ffb627"/>
+    </linearGradient>
+  </defs>
+  <rect x="20" y="20" rx="24" ry="24" width="560" height="300" fill="#121829" stroke="#26314e"/>
+  <text x="60" y="90" font-size="48" font-family="Inter,Arial" fill="#ffa116">TEMU</text>
+  <text x="60" y="140" font-size="22" font-family="Inter,Arial" fill="#dbe4ff">Tarjeta regalo promocional</text>
+  <circle cx="520" cy="80" r="24" fill="url(#gg)"/>
+  <text x="60" y="230" font-size="72" font-weight="800" font-family="Inter,Arial" fill="url(#gg)">500€</text>
+</svg>
